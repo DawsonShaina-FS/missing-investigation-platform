@@ -57,7 +57,10 @@ Explore case-specific evidence, manage saved investigations, and track investiga
 
 Discover the platform's purpose, investigative experience, and interactive features.
 
-[View About Page Screenshot](docs/screenshots/about.png)
+<p align="center">
+  <img src="docs/screenshots/about.png" alt="About MISSING" width="85%">
+</p>
+
 
 ---
 
