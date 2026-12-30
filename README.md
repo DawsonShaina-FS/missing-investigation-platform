@@ -7,6 +7,8 @@
 
 **Uncover the truth. One clue at a time.**
 
+**[Explore the Live Application](https://missing-investigation-platform.vercel.app)**
+
 React.js · JavaScript · React Flow · Fuse.js · Vite
 
 </div>
